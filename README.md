@@ -1,78 +1,86 @@
-# Hi, I'm Onur
+ 
+<div align="center">
 
-### Software Developer | Building Digital Products & Solutions
+# Hi, I'm Onur 👋
 
-I enjoy turning ideas into practical software products. My work focuses on web applications, mobile development, business automation, and useful digital tools.
+### Software Developer | Digital Product Builder
 
-Currently building and exploring projects through **Caria Digital** and independent software initiatives.
+Building web applications, mobile apps and practical digital solutions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karaozonur)
+[![Website](https://img.shields.io/badge/Caria_Digital-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cariadigital.com)
+
+</div>
 
 ---
 
-### About Me
+### 👨‍💻 About Me
 
-- Developing web applications with C# and ASP.NET Core.
-- Building cross-platform mobile applications with Flutter.
-- Interested in software architecture, database design, and automation.
-- Working on SaaS products and practical digital solutions.
-- Always exploring new technologies and improving my development workflow.
+- Building software products and digital solutions.
+- Developing web applications with **C# and ASP.NET Core**.
+- Creating mobile applications with **Flutter**.
+- Interested in software architecture, databases and automation.
+- Working on independent projects and products at **Caria Digital**.
 
-### Tech Stack
+---
 
-**Backend & Frameworks**
+### 🛠️ Technologies & Tools
 
-`C#` `ASP.NET Core` `Entity Framework Core` `REST API`
+<div align="center">
 
-**Frontend**
+**Backend & Development**
 
-`HTML5` `CSS3` `JavaScript` `Bootstrap`
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,js,html,css,bootstrap)](https://skillicons.dev)
 
 **Mobile Development**
 
-`Flutter` `Dart`
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,androidstudio)](https://skillicons.dev)
 
-**Database**
+**Database & Tools**
 
-`Microsoft SQL Server` `MariaDB` `SQLite`
+[![My Skills](https://skillicons.dev/icons?i=mssql,mysql,sqlite,git,github,visualstudio,vscode,cloudflare)](https://skillicons.dev)
 
-**Tools & Technologies**
-
-`Git` `GitHub` `Cloudflare` `IIS`
+</div>
 
 ---
 
-### Projects & Interests
+### 🚀 Projects
 
-| Project       | Description                                 |
-| ------------- | ------------------------------------------- |
-| Caria Digital | Digital solutions and business software     |
-| Calcora       | Smart calculator mobile application         |
-| URLItem       | URL management, QR codes and link analytics |
-| Web Tools     | Free online tools platform                  |
-| Salah Streak  | Prayer tracking mobile application          |
-
----
-
-### GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=karaozonur&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=karaozonur\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=karaozonur&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=karaozonur\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=karaozonur&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=karaozonur\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+| Project | Description |
+|:---|:---|
+| **Caria Digital** | Business software and digital solutions |
+| **Calcora** | Smart calculator mobile application |
+| **URLItem** | URL shortener, QR codes and link analytics |
+| **Web Tools** | Free online tools platform |
+| **Salah Streak** | Prayer tracking mobile application |
 
 ---
 
-### Connect With Me
+### 📊 GitHub Statistics
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/karaozonur](https://github.com/karaozonur)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://cariadigital.com](https://cariadigital.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Caria%20Digital-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Caria%20Digital-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=karaozonur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karaozonur&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=karaozonur&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building useful things, one project at a time.\</i>
-\</p>
+### 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karaozonur)
+[![Website](https://img.shields.io/badge/Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cariadigital.com)
+
+</div>
+
+<div align="center">
+
+*Turning ideas into useful software.*
+
+</div>
